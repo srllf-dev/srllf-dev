@@ -1,33 +1,91 @@
-# Olá, sou Silvio Lobo
+<h1 align="center">Silvio Lobo</h1>
 
-Estudante de Sistemas de Informação na CESAR School | Desenvolvimento de Software
+<p align="center">
+  <code>Information Systems Student | Software Development | IoT & AI-Assisted Engineering</code>
+</p>
 
-## Sobre mim
+<p align="center">
+  <a href="mailto:lobosilvio.dev@gmail.com"><img alt="E-mail" src="https://img.shields.io/badge/E--mail-Contato-172A46?style=for-the-badge&logo=gmail&logoColor=9DB7DE"></a>
+  <a href="https://www.linkedin.com/in/silvio-lobo/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Silvio%20Lobo-172A46?style=for-the-badge&logo=linkedin&logoColor=9DB7DE"></a>
+</p>
 
-Experiência em projetos acadêmicos de desenvolvimento de software, automação e gestão de produto. Atuação como Product Owner, com levantamento de requisitos, priorização de backlog, histórias de usuário e critérios de aceitação. Interesse em desenvolvimento full stack, IoT e engenharia de software assistida por IA. Em busca da primeira oportunidade de estágio em tecnologia.
+---
 
-## Tecnologias e ferramentas
+### 👋 Sobre mim
 
-**Utilizadas em projetos:** C, C++, Python, JavaScript, HTML, CSS, Git, GitHub, Arduino, raylib e CMake.
+Sou estudante de **Sistemas de Informação na CESAR School**, com interesse em desenvolvimento de software, automação, IoT e engenharia de software assistida por inteligência artificial.
 
-**Em aprofundamento:** React, TypeScript, Django, PostgreSQL e APIs REST.
+Participo de projetos acadêmicos e colaborativos que envolvem desenvolvimento web, programação em C e integração entre hardware e software. No **Centraliza**, atuei como **Product Owner**, trabalhando com levantamento de requisitos, priorização de backlog, histórias de usuário e critérios de aceitação, além de contribuir com o desenvolvimento de funcionalidades.
 
-## Projetos em destaque
+Atualmente, aprofundo meus conhecimentos em desenvolvimento full stack e busco minha **primeira oportunidade de estágio em tecnologia**.
 
-| Projeto | Descrição |
-| --- | --- |
-| [Centraliza](https://github.com/arthur-afonso-GIT/centraliza) | Plataforma de gestão de demandas de Vigilância em Saúde do Trabalhador. Atuação como Product Owner e contribuição em regras de prazos, permissões e testes. |
-| [The Last Rite](https://github.com/lucasberenguer/TheLastRite) | Roguelite 2D em C e raylib. Contribuições em combate, modo cooperativo, colisões, mapas e testes. |
-| [Energia-Certa](https://github.com/srllf-dev/Energia-Certa) | Protótipo de disjuntor inteligente com Arduino, C++ e comunicação serial em Python. |
-| Compasso | Site institucional responsivo em HTML, CSS e JavaScript, com interfaces interativas e acessibilidade. |
+---
 
-## Premiações e reconhecimentos
+### 🛠️ Tech Stack & Ferramentas
 
-- **1º lugar — Ideathon DSE Community (22/08/2026):** Kairos, proposta de IA para identificar lacunas educacionais e elaborar planos de ensino.
-- **Melhor Interface Gráfica — Tech Night (25/11/2026):** The Last Rite, jogo 2D com desafios de lógica proposicional integrados ao combate.
-- **Projeto Destaque — Mostra TechDesign, Projetos 2 (2026):** Centraliza, plataforma de gestão de demandas de Vigilância em Saúde do Trabalhador.
+**Tecnologias utilizadas em projetos**
 
-## Contato
+![C](https://img.shields.io/badge/C-172A46?style=flat&logo=c&logoColor=9DB7DE)
+![C++](https://img.shields.io/badge/C%2B%2B-172A46?style=flat&logo=cplusplus&logoColor=9DB7DE)
+![Python](https://img.shields.io/badge/Python-172A46?style=flat&logo=python&logoColor=9DB7DE)
+![JavaScript](https://img.shields.io/badge/JavaScript-172A46?style=flat&logo=javascript&logoColor=9DB7DE)
+![HTML5](https://img.shields.io/badge/HTML5-172A46?style=flat&logo=html5&logoColor=9DB7DE)
+![CSS3](https://img.shields.io/badge/CSS3-172A46?style=flat&logo=css&logoColor=9DB7DE)
+![Git](https://img.shields.io/badge/Git-172A46?style=flat&logo=git&logoColor=9DB7DE)
+![GitHub](https://img.shields.io/badge/GitHub-172A46?style=flat&logo=github&logoColor=9DB7DE)
+![Arduino](https://img.shields.io/badge/Arduino-172A46?style=flat&logo=arduino&logoColor=9DB7DE)
+![CMake](https://img.shields.io/badge/CMake-172A46?style=flat&logo=cmake&logoColor=9DB7DE)
 
-- [LinkedIn](https://www.linkedin.com/in/silvio-lobo/)
-- [lobosilvio.dev@gmail.com](mailto:lobosilvio.dev@gmail.com)
+**Em aprofundamento**
+
+![React](https://img.shields.io/badge/React-243954?style=flat&logo=react&logoColor=9DB7DE)
+![TypeScript](https://img.shields.io/badge/TypeScript-243954?style=flat&logo=typescript&logoColor=9DB7DE)
+![Django](https://img.shields.io/badge/Django-243954?style=flat&logo=django&logoColor=9DB7DE)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-243954?style=flat&logo=postgresql&logoColor=9DB7DE)
+![REST API](https://img.shields.io/badge/REST%20APIs-243954?style=flat&logo=fastapi&logoColor=9DB7DE)
+
+---
+
+### 💻 Projetos em destaque
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏢 <a href="https://github.com/arthur-afonso-GIT/centraliza">Centraliza</a></h3>
+      <p>Plataforma de gestão de demandas de Vigilância em Saúde do Trabalhador. Atuei como <strong>Product Owner</strong> e contribuí com regras de prazos, permissões e testes.</p>
+      <p><strong>Stack do projeto:</strong> Django · React · TypeScript · PostgreSQL</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎮 <a href="https://github.com/lucasberenguer/TheLastRite">The Last Rite</a></h3>
+      <p>Roguelite de ação 2D, com desafios de lógica integrados ao combate. Contribuí com mecânicas, modo cooperativo local, colisões, mapas e testes.</p>
+      <p><strong>Tech:</strong> C · raylib · CMake</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚡ <a href="https://github.com/srllf-dev/Energia-Certa">Energia-Certa</a></h3>
+      <p>Protótipo acadêmico de disjuntor eletrônico inteligente com monitoramento de corrente, controle de relé e integração por comunicação serial.</p>
+      <p><strong>Tech:</strong> Arduino · C++ · Python · PySerial</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧭 Compasso</h3>
+      <p>Site institucional responsivo com navegação interativa, animações em JavaScript e recursos de acessibilidade.</p>
+      <p><strong>Tech:</strong> HTML · CSS · JavaScript</p>
+      <p><em>Repositório privado.</em></p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🏆 Premiações e reconhecimentos
+
+- **1º lugar — Ideathon DSE Community (22/08/2026):** proposta do **Kairos**, uma IA para identificar lacunas educacionais e propor planos de ensino.
+- **Melhor Interface Gráfica — Tech Night (25/11/2026):** reconhecimento pelo jogo **The Last Rite**.
+- **Projeto Destaque — Mostra TechDesign, Projetos 2 (2026):** **Centraliza**, plataforma de gestão de demandas de Vigilância em Saúde do Trabalhador.
+
+---
+
+<p align="center">
+  <sub>Recife, Pernambuco · <a href="mailto:lobosilvio.dev@gmail.com">lobosilvio.dev@gmail.com</a></sub>
+</p>
