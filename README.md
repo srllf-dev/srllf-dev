@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3NzR0Z2Z5eXV4eDBsdmIyNW4yb3o3YjY3bHhkZmVtcjB6bjA4YzZwNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/0fz5uNPHnoVHLEhAW2/giphy.gif" alt="Banner animado" width="100%" />
+</p>
+
 <h1 align="center">Silvio Lobo</h1>
 
 <p align="center">
@@ -62,17 +66,12 @@ Atualmente, aprofundo meus conhecimentos em desenvolvimento full stack e busco m
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td colspan="2" valign="top">
       <h3>⚡ <a href="https://github.com/srllf-dev/Energia-Certa">Energia-Certa</a></h3>
       <p>Protótipo acadêmico de disjuntor eletrônico inteligente com monitoramento de corrente, controle de relé e integração por comunicação serial.</p>
       <p><strong>Tech:</strong> Arduino · C++ · Python · PySerial</p>
     </td>
-    <td width="50%" valign="top">
-      <h3>🧭 Compasso</h3>
-      <p>Site institucional responsivo com navegação interativa, animações em JavaScript e recursos de acessibilidade.</p>
-      <p><strong>Tech:</strong> HTML · CSS · JavaScript</p>
-      <p><em>Repositório privado.</em></p>
-    </td>
+    
   </tr>
 </table>
 
@@ -83,6 +82,17 @@ Atualmente, aprofundo meus conhecimentos em desenvolvimento full stack e busco m
 - **1º lugar — Ideathon DSE Community (22/08/2026):** proposta do **Kairos**, uma IA para identificar lacunas educacionais e propor planos de ensino.
 - **Melhor Interface Gráfica — Tech Night (25/11/2026):** reconhecimento pelo jogo **The Last Rite**.
 - **Projeto Destaque — Mostra TechDesign, Projetos 2 (2026):** **Centraliza**, plataforma de gestão de demandas de Vigilância em Saúde do Trabalhador.
+
+---
+
+### 🐍 Contribution Graph
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/srllf-dev/srllf-dev/output/github-contribution-grid-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/srllf-dev/srllf-dev/output/github-contribution-grid-snake.svg" alt="Animação das contribuições no GitHub" width="100%" />
+  </picture>
+</p>
 
 ---
 
